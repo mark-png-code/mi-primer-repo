@@ -1,2 +1,12 @@
-# mi-primer-repo
-Mi primer repositorio en GitHub
+# Mi primer repositorio
+
+Bienvenido a mi primer repositoro en GitHub.
+
+Este proyecto es para aprender a usar Git y GitHub.
+
+## Pasos aprendidos
+
+- Crear un repositorio
+- Clonar el repositorio en el ordenador
+- Hacer cambios
+- Abrir un Pull Request
