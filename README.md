@@ -1,6 +1,6 @@
 # Mi primer repositorio
 
-Bienvenido a mi primer repositoro en GitHub.
+Bienvenido a mi primer repositorio en GitHub.
 
 Este proyecto es para aprender a usar Git y GitHub.
 
